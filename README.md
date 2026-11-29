@@ -17,22 +17,22 @@
 
 <p align="center">
   <a href="https://www.daneshjooyar.com/earn-money-from-youtube/" target="_blank">
-    <img src="https://www.daneshjooyar.com/wp-content/uploads/2023/06/You-Tube-min-1024x576.png" width="48%" alt="کسب درآمد از یوتیوب با هوش مصنوعی" />
+    <img src="https://www.daneshjooyar.com/wp-content/uploads/2023/06/You-Tube-min-1024x576.png" width="32%" alt="کسب درآمد از یوتیوب با هوش مصنوعی" />
   </a>
   <a href="https://www.daneshjooyar.com/create-automatic-subtitles/" target="_blank">
-    <img src="https://www.daneshjooyar.com/wp-content/uploads/2024/08/Subtitle-min-1024x576.png" width="48%" alt="ساخت زیرنویس خودکار فارسی با هوش مصنوعی" />
+    <img src="https://www.daneshjooyar.com/wp-content/uploads/2024/08/Subtitle-min-1024x576.png" width="32%" alt="ساخت زیرنویس خودکار فارسی با هوش مصنوعی" />
   </a>
   <a href="https://www.daneshjooyar.com/filmora-training/" target="_blank">
-    <img src="https://www.daneshjooyar.com/wp-content/uploads/2024/02/filmora-min-1024x576.png" width="48%" alt="آموزش فیلمورا با هوش مصنوعی" />
+    <img src="https://www.daneshjooyar.com/wp-content/uploads/2024/02/filmora-min-1024x576.png" width="32%" alt="آموزش فیلمورا با هوش مصنوعی" />
   </a>
   <a href="https://www.daneshjooyar.com/instagram-bio-page/" target="_blank">
-    <img src="https://www.daneshjooyar.com/wp-content/uploads/2025/11/Landing-Page-1024x576.png" width="48%" alt="ساخت صفحه بیو و لندینگ پیج اینستاگرام" />
+    <img src="https://www.daneshjooyar.com/wp-content/uploads/2025/11/Landing-Page-1024x576.png" width="32%" alt="ساخت صفحه بیو و لندینگ پیج اینستاگرام" />
   </a>
   <a href="https://www.daneshjooyar.com/creating-a-digital-face/" target="_blank">
-    <img src="https://www.daneshjooyar.com/wp-content/uploads/2025/11/Digital-Face-Creation-Tutorial-1024x576.png" width="48%" alt="ساخت چهره دیجیتال با هوش مصنوعی" />
+    <img src="https://www.daneshjooyar.com/wp-content/uploads/2025/11/Digital-Face-Creation-Tutorial-1024x576.png" width="32%" alt="ساخت چهره دیجیتال با هوش مصنوعی" />
   </a>
   <a href="https://www.daneshjooyar.com/android-box/" target="_blank">
-    <img src="https://www.daneshjooyar.com/wp-content/uploads/2025/05/Android-box-min-1024x576.png" width="48%" alt="آموزش اندروید باکس" />
+    <img src="https://www.daneshjooyar.com/wp-content/uploads/2025/05/Android-box-min-1024x576.png" width="32%" alt="آموزش اندروید باکس" />
   </a>
 </p>
 
@@ -40,9 +40,7 @@
 
 ---
 
-<div align="center">
-
-<img height="180em" src="https://github-readme-stats.vercel.app/api?username=a-karami39&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true" />
-<img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=a-karami39&layout=compact&theme=tokyonight" />
-
-</div>
+<p align="center">
+  <img width="53%" src="https://github-readme-stats.vercel.app/api?username=a-karami39&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true" />
+  <img width="44%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=a-karami39&layout=compact&theme=tokyonight" />
+</p>
